@@ -1,0 +1,116 @@
+{
+  "title": "Zero Times Infinity Converter",
+  "creator": "Dan McCreary",
+  "subject": [
+    "Calculus",
+    "L'Hospital's Rule",
+    "Indeterminate Forms",
+    "Limits"
+  ],
+  "description": "Interactive flowchart for converting an indeterminate product (0 times infinity) into a quotient for L'Hospital's Rule. For three example limits, students choose which factor to flip into the denominator and see the rewritten quotient, the result of one round of L'Hospital's Rule, and whether the conversion made the limit simpler or messier.",
+  "date": "2026-10-01",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "gradeLevel": [
+      "11",
+      "12"
+    ],
+    "subjectArea": "Mathematics",
+    "topic": "L'Hospital's Rule - Indeterminate Products",
+    "learningObjectives": [
+      "Convert indeterminate products into quotient form suitable for L'Hospital's Rule",
+      "Identify which factor approaches 0 and which approaches infinity",
+      "Choose the conversion that produces simpler derivatives"
+    ],
+    "bloomsTaxonomy": "Apply",
+    "bloomsVerb": "convert",
+    "duration": "10-15 minutes",
+    "prerequisites": [
+      "L'Hospital's Rule for 0/0 and infinity/infinity",
+      "Derivatives of logarithmic, exponential and trigonometric functions",
+      "Chain rule"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.11.10",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 578
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5.js 1.11.10"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": false
+    }
+  },
+  "userInterface": {
+    "controls": [
+      {
+        "type": "button",
+        "name": "exampleButtons",
+        "label": "Example",
+        "description": "Choose one of three limits: x ln x, x e^(-x), or x sin(1/x)"
+      },
+      {
+        "type": "button",
+        "name": "methodButtons[0]",
+        "label": "Try Method 1",
+        "description": "Flip the factor that approaches 0 into the denominator (infinity/infinity form)"
+      },
+      {
+        "type": "button",
+        "name": "methodButtons[1]",
+        "label": "Try Method 2",
+        "description": "Flip the factor that approaches infinity into the denominator (0/0 form)"
+      },
+      {
+        "type": "button",
+        "name": "resetButton",
+        "label": "Reset",
+        "description": "Hide both method cards"
+      }
+    ]
+  },
+  "simulation": {
+    "modelType": "Interactive Flowchart",
+    "variables": [
+      "exampleIndex - which of the three limits is shown",
+      "revealed - which of the two conversion methods have been tried"
+    ],
+    "equations": [
+      "x ln x = (ln x)/(1/x) = x/(1/ln x)",
+      "x e^(-x) = x/e^x = e^(-x)/(1/x)",
+      "x sin(1/x) = x/csc(1/x) = sin(1/x)/(1/x)"
+    ],
+    "assumptions": [
+      "Only one round of L'Hospital's Rule is shown for each conversion"
+    ]
+  },
+  "pedagogical": {
+    "pattern": "Worked example followed by predict-and-check practice",
+    "teachingStrategy": "Students predict which conversion is better, try it, and get immediate feedback",
+    "keyQuestions": [
+      "Which factor approaches 0 and which approaches infinity?",
+      "What happens to the derivative of a factor after it is flipped into the denominator?",
+      "Why does Method 2 win for x sin(1/x) when Method 1 won for the other two?"
+    ],
+    "commonMisconceptions": [
+      "Applying L'Hospital's Rule directly to a product",
+      "Believing 0 times infinity is always 0",
+      "Assuming the same conversion method is always best"
+    ],
+    "assessmentOpportunities": [
+      "Students predict the better conversion before revealing a method card",
+      "Students convert a new 0 times infinity limit and justify which factor they flipped"
+    ]
+  },
+  "chapter": "15-lhospitals-rule-and-applications"
+}

@@ -127,6 +127,8 @@ A **related rates diagram** is essential for understanding the problem and writi
 
 #### Diagram: Related Rates Problem Setup
 
+<iframe src="../../sims/related-rates-problem-setup/main.html" width="100%" height="567px" scrolling="no"></iframe>
+
 <details markdown="1">
 <summary>Related Rates Problem Setup Infographic Specification</summary>
 
@@ -364,6 +366,8 @@ Shadow tip position = $x + s$
 $$\frac{d}{dt}(x + s) = \frac{dx}{dt} + \frac{ds}{dt} = 4 + \frac{8}{3} = \frac{20}{3} \approx 6.67 \text{ ft/sec}$$
 
 #### Diagram: Shadow Problem Similar Triangles
+
+<iframe src="../../sims/shadow-problem-similar-triangles/main.html" width="100%" height="537px" scrolling="no"></iframe>
 
 <details markdown="1">
 <summary>Shadow Problem Similar Triangles Infographic Specification</summary>
@@ -754,6 +758,8 @@ For small $dx$, these are nearly equal: $\Delta y \approx dy$
 This is exactly what linear approximation tells us, just in different notation!
 
 #### Diagram: dy vs Delta y Comparison
+
+<iframe src="../../sims/dy-vs-delta-y-comparison/main.html" width="100%" height="587px" scrolling="no"></iframe>
 
 <details markdown="1">
 <summary>dy vs Delta y Comparison Infographic Specification</summary>

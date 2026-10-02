@@ -130,6 +130,7 @@ nav:
     - Direction of Motion Analyzer: sims/direction-of-motion-analyzer/index.md
     - Discontinuity Types: sims/discontinuity-types/index.md
     - Domain and Range Visualizer: sims/domain-range-visualizer/index.md
+    - dy vs Delta y Comparison: sims/dy-vs-delta-y-comparison/index.md
     - End Behavior Explorer: sims/end-behavior/index.md
     - EVT Conditions Explorer: sims/evt-conditions/index.md
     - Extrema Types: sims/extrema-types/index.md
@@ -178,9 +179,11 @@ nav:
     - Rolle's Theorem Visualizer: sims/rolles-theorem/index.md
     - Product Rule Visualizer: sims/product-rule-viz/index.md
     - Rate Interpretation Dashboard: sims/rate-interpretation-dashboard/index.md
+    - Related Rates Problem Setup: sims/related-rates-problem-setup/index.md
     - Rule Selector: sims/rule-selector/index.md
     - Secant to Tangent: sims/secant-to-tangent/index.md
     - Second Derivative Explorer: sims/second-derivative-explorer/index.md
+    - Shadow Problem Similar Triangles: sims/shadow-problem-similar-triangles/index.md
     - Sigma Notation Visualizer: sims/sigma-notation-visualizer/index.md
     - Sign Chart Builder: sims/sign-chart-builder/index.md
     - Three Connected Graphs Explorer: sims/three-graphs-explorer/index.md
@@ -199,6 +202,7 @@ nav:
     - Unit Circle: sims/unit-circle/index.md
     - Vertical Asymptote Explorer: sims/vertical-asymptote/index.md
     - Vertical Line Test: sims/vertical-line-test/index.md
+    - Zero Times Infinity Converter: sims/zero-times-infinity-converter/index.md
     - Zoom to Linear: sims/zoom-to-linear/index.md
     - Sketch from Derivative Info: sims/sketch-from-info/index.md
     - Verification Methods: sims/verification-methods/index.md

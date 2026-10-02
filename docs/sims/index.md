@@ -1,6 +1,6 @@
 ---
 title: MicroSims Gallery
-description: Interactive educational simulations for exploring calculus concepts. Browse all 123 MicroSims with visual previews.
+description: Interactive educational simulations for exploring calculus concepts. Browse all 127 MicroSims with visual previews.
 hide:
   - toc
 ---
@@ -221,6 +221,12 @@ Each MicroSim focuses on a single learning objective and provides immediate visu
     ![Domain and Range Visualizer](./domain-range-visualizer/domain-range-visualizer.png)
 
     An interactive MicroSim that helps students interpret domain and range graphically by showing function graphs with highlighted number lines.
+
+-   **[dy vs Delta y Comparison](./dy-vs-delta-y-comparison/index.md)**
+
+    ![dy vs Delta y Comparison](./dy-vs-delta-y-comparison/dy-vs-delta-y-comparison.png)
+
+    Compare the differential dy (rise along the tangent line) with the actual change Delta y (rise along the curve) for the same step dx.
 
 -   **[End Behavior Explorer](./end-behavior/index.md)**
 
@@ -576,6 +582,12 @@ Each MicroSim focuses on a single learning objective and provides immediate visu
 
     Interactive dashboard for interpreting derivative values in context across multiple real-world scenarios.
 
+-   **[Related Rates Problem Setup](./related-rates-problem-setup/index.md)**
+
+    ![Related Rates Problem Setup](./related-rates-problem-setup/related-rates-problem-setup.png)
+
+    Step-through diagram showing how to label a related rates problem: letters for changing quantities, numbers for constants, arrows for rates, and the linking equation.
+
 -   **[Four Riemann Sum Methods Comparison](./riemann-sum-methods/index.md)**
 
     ![Four Riemann Sum Methods Comparison](./riemann-sum-methods/riemann-sum-methods.png)
@@ -605,6 +617,12 @@ Each MicroSim focuses on a single learning objective and provides immediate visu
     ![Second Derivative Explorer](./second-derivative-explorer/second-derivative-explorer.png)
 
     Interactive visualization showing f(x), f'(x), and f''(x) in three synchronized panels.
+
+-   **[Shadow Problem Similar Triangles](./shadow-problem-similar-triangles/index.md)**
+
+    ![Shadow Problem Similar Triangles](./shadow-problem-similar-triangles/shadow-problem-similar-triangles.png)
+
+    Highlight the two similar triangles in a street-lamp shadow problem and see how they produce the proportion 15/(x + s) = 6/s.
 
 -   **[Sigma Notation Visualizer](./sigma-notation-visualizer/index.md)**
 
@@ -744,6 +762,12 @@ Each MicroSim focuses on a single learning objective and provides immediate visu
 
     Interactive tool for testing whether graphs represent functions using the vertical line test.
 
+-   **[Zero Times Infinity Converter](./zero-times-infinity-converter/index.md)**
+
+    ![Zero Times Infinity Converter](./zero-times-infinity-converter/zero-times-infinity-converter.png)
+
+    Interactive flowchart for converting a 0 times infinity limit into a quotient for L'Hospital's Rule by choosing which factor to flip.
+
 -   **[Zoom to Linear](./zoom-to-linear/index.md)**
 
     ![Zoom to Linear](./zoom-to-linear/zoom-to-linear.png)
@@ -765,4 +789,4 @@ MicroSims are lightweight, interactive educational simulations designed for brow
 
 All MicroSims in this course use open-source JavaScript libraries (primarily p5.js) so students can view the source code and learn from the implementations.
 
-**Total MicroSims:** 123
+**Total MicroSims:** 127

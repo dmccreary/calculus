@@ -1,0 +1,121 @@
+{
+  "title": "dy vs Delta y Comparison",
+  "creator": "Dan McCreary",
+  "subject": [
+    "Calculus",
+    "Differentials",
+    "Linear Approximation",
+    "Tangent Line"
+  ],
+  "description": "Interactive graph comparing the differential dy (rise along the tangent line) with the actual change Delta y (rise along the curve) for the same step dx. Students adjust the point and the step size, switch between a concave up and a concave down curve, and see the error between dy and Delta y grow and shrink.",
+  "date": "2026-10-01",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "gradeLevel": [
+      "11",
+      "12"
+    ],
+    "subjectArea": "Mathematics",
+    "topic": "Differentials - dy versus Delta y",
+    "learningObjectives": [
+      "Differentiate between the actual change Delta y (along the curve) and the differential dy (along the tangent line)",
+      "Relate the sign of the error Delta y - dy to the concavity of the curve",
+      "Explain why Delta y is approximately dy when dx is small"
+    ],
+    "bloomsTaxonomy": "Analyze",
+    "bloomsVerb": "differentiate",
+    "duration": "10-15 minutes",
+    "prerequisites": [
+      "Derivative as the slope of the tangent line",
+      "Linear approximation",
+      "Concavity"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.11.10",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 585
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5.js 1.11.10"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": false
+    }
+  },
+  "userInterface": {
+    "controls": [
+      {
+        "type": "button",
+        "name": "curveButtons",
+        "label": "Curve",
+        "description": "Choose f(x) = x^2 (concave up) or f(x) = sqrt(x) (concave down)"
+      },
+      {
+        "type": "slider",
+        "name": "xSlider",
+        "label": "Point x",
+        "description": "The x-coordinate of the point of tangency",
+        "min": 0.5,
+        "max": 1.5,
+        "default": 1,
+        "step": 0.05
+      },
+      {
+        "type": "slider",
+        "name": "dxSlider",
+        "label": "Step dx",
+        "description": "The horizontal step dx (equal to Delta x)",
+        "min": 0.05,
+        "max": 1.5,
+        "default": 1,
+        "step": 0.05
+      }
+    ]
+  },
+  "simulation": {
+    "modelType": "Mathematical Visualization",
+    "variables": [
+      "x - point of tangency",
+      "dx - horizontal step (equal to Delta x)",
+      "dy - rise along the tangent line",
+      "Delta y - actual rise along the curve",
+      "error - Delta y minus dy"
+    ],
+    "equations": [
+      "dy = f'(x) dx",
+      "Delta y = f(x + dx) - f(x)",
+      "error = Delta y - dy"
+    ],
+    "assumptions": [
+      "The x and y axes use different scales so both curves fill the chart"
+    ]
+  },
+  "pedagogical": {
+    "pattern": "Comparison tool with parameter exploration",
+    "teachingStrategy": "Compare two quantities side by side, then look for the pattern as dx shrinks and as concavity flips",
+    "keyQuestions": [
+      "Which vertical segment follows the tangent line and which follows the curve?",
+      "When does dy overestimate Delta y, and when does it underestimate?",
+      "How fast does the error shrink as dx shrinks?"
+    ],
+    "commonMisconceptions": [
+      "Treating dy and Delta y as two names for the same quantity",
+      "Believing dy is always smaller than Delta y",
+      "Assuming the error shrinks at the same rate as dx"
+    ],
+    "assessmentOpportunities": [
+      "Students label dx, dy, Delta y and the error on a blank sketch",
+      "Students predict the sign of the error from the concavity before switching curves"
+    ]
+  },
+  "chapter": "14-related-rates-and-linear-approximation"
+}

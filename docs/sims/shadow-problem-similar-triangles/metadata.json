@@ -1,0 +1,123 @@
+{
+  "title": "Shadow Problem Similar Triangles",
+  "creator": "Dan McCreary",
+  "subject": [
+    "Calculus",
+    "Related Rates",
+    "Similar Triangles",
+    "Proportions"
+  ],
+  "description": "Interactive street-lamp diagram for the classic shadow problem. Students highlight the big triangle (lamp post to shadow tip) and the small triangle (person to shadow tip), see the matching angle marks that make them similar, and watch the proportion 15/(x + s) = 6/s stay true as the person walks.",
+  "date": "2026-10-01",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "gradeLevel": [
+      "11",
+      "12"
+    ],
+    "subjectArea": "Mathematics",
+    "topic": "Related Rates - Shadow Problems and Similar Triangles",
+    "learningObjectives": [
+      "Explain how similar triangles arise in shadow problems and how to set up the proportion",
+      "Identify the height and base of each triangle, including why the base of the large triangle is x + s",
+      "Describe how the shadow length depends on the distance from the lamp"
+    ],
+    "bloomsTaxonomy": "Understand",
+    "bloomsVerb": "explain",
+    "duration": "10-15 minutes",
+    "prerequisites": [
+      "Similar triangles",
+      "Solving proportions",
+      "Introduction to related rates"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.11.10",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 535
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5.js 1.11.10"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": false
+    }
+  },
+  "userInterface": {
+    "controls": [
+      {
+        "type": "button",
+        "name": "bigButton",
+        "label": "Big Triangle",
+        "description": "Highlight only the triangle from the lamp post to the shadow tip"
+      },
+      {
+        "type": "button",
+        "name": "smallButton",
+        "label": "Small Triangle",
+        "description": "Highlight only the triangle from the person to the shadow tip"
+      },
+      {
+        "type": "button",
+        "name": "bothButton",
+        "label": "Both",
+        "description": "Show both triangles with their matching angle marks"
+      },
+      {
+        "type": "slider",
+        "name": "distanceSlider",
+        "label": "Distance x",
+        "description": "Distance from the lamp post to the person in feet",
+        "min": 6,
+        "max": 21,
+        "default": 12,
+        "step": 0.5
+      }
+    ]
+  },
+  "simulation": {
+    "modelType": "Geometric Visualization",
+    "variables": [
+      "x - distance from the lamp post to the person (ft)",
+      "s - length of the shadow (ft)",
+      "15 ft - lamp height (constant)",
+      "6 ft - person height (constant)"
+    ],
+    "equations": [
+      "15/(x + s) = 6/s",
+      "s = (2/3)x"
+    ],
+    "assumptions": [
+      "The ground is level",
+      "The lamp is a point light source at the top of the post",
+      "The person stands straight up"
+    ]
+  },
+  "pedagogical": {
+    "pattern": "Concrete data visibility with user-controlled highlighting",
+    "teachingStrategy": "Isolate each triangle, then compare matching sides and angles",
+    "keyQuestions": [
+      "Which angle do the two triangles share?",
+      "What is the base of the big triangle?",
+      "Why do the two fractions always have the same value?"
+    ],
+    "commonMisconceptions": [
+      "Using x instead of x + s as the base of the large triangle",
+      "Believing the proportion only holds at one position of the person",
+      "Confusing the speed of the shadow tip with the rate the shadow lengthens"
+    ],
+    "assessmentOpportunities": [
+      "Students outline both triangles on a blank shadow diagram and mark the equal angles",
+      "Students write the proportion for a new lamp height and person height"
+    ]
+  },
+  "chapter": "14-related-rates-and-linear-approximation"
+}

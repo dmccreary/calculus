@@ -266,6 +266,8 @@ So $\lim_{x \to 0^+} x \ln x = 0$. The zero "wins" against the infinity!
 
 #### Diagram: Zero Times Infinity Converter
 
+<iframe src="../../sims/zero-times-infinity-converter/main.html" width="100%" height="580px" scrolling="no"></iframe>
+
 <details markdown="1">
 <summary>Zero Times Infinity Converter Infographic Specification</summary>
 
