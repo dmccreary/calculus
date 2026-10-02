@@ -1,0 +1,126 @@
+{
+  "title": "Related Rates Problem Setup",
+  "creator": "Dan McCreary",
+  "subject": [
+    "Calculus",
+    "Related Rates",
+    "Problem Setup",
+    "Implicit Differentiation"
+  ],
+  "description": "Step-through diagram that shows how to label a related rates problem. Using the sliding ladder and the inflating balloon, students add letters for changing quantities, numbers for constants, arrows for rates, and the equation that links them. A time slider reveals which quantities really change.",
+  "date": "2026-10-01",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "gradeLevel": [
+      "11",
+      "12"
+    ],
+    "subjectArea": "Mathematics",
+    "topic": "Related Rates - Drawing and Labeling the Diagram",
+    "learningObjectives": [
+      "Interpret related rates scenarios by identifying changing quantities, constants, and their relationships in a diagram",
+      "Explain why a changing quantity must be labeled with a variable instead of its value at one instant",
+      "Classify each rate as positive or negative from the direction of its arrow"
+    ],
+    "bloomsTaxonomy": "Understand",
+    "bloomsVerb": "interpret",
+    "duration": "10-15 minutes",
+    "prerequisites": [
+      "Pythagorean theorem",
+      "Volume of a sphere",
+      "Derivative as a rate of change",
+      "Implicit differentiation"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "1.11.10",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 565
+    },
+    "responsive": true,
+    "dependencies": [
+      "p5.js 1.11.10"
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": false
+    }
+  },
+  "userInterface": {
+    "controls": [
+      {
+        "type": "button",
+        "name": "startOverButton",
+        "label": "Start Over",
+        "description": "Return to step 1, the unlabeled sketch"
+      },
+      {
+        "type": "button",
+        "name": "prevButton",
+        "label": "Previous",
+        "description": "Go back one labeling step"
+      },
+      {
+        "type": "button",
+        "name": "nextButton",
+        "label": "Next",
+        "description": "Reveal the next labeling step"
+      },
+      {
+        "type": "slider",
+        "name": "timeSlider",
+        "label": "Time",
+        "description": "Elapsed time in seconds; slides the ladder and inflates the balloon",
+        "min": 0,
+        "max": 3,
+        "default": 2,
+        "step": 0.1
+      }
+    ]
+  },
+  "simulation": {
+    "modelType": "Mathematical Visualization",
+    "variables": [
+      "b - distance from the wall to the base of the ladder (ft)",
+      "h - height of the top of the ladder (ft)",
+      "L - ladder length, constant at 10 ft",
+      "r - radius of the balloon (cm)",
+      "V - volume of the balloon (cubic cm)"
+    ],
+    "equations": [
+      "b^2 + h^2 = L^2",
+      "V = (4/3) pi r^3",
+      "b = 2 + 2t (db/dt = 2 ft/sec)",
+      "V = V0 + 100t (dV/dt = 100 cubic cm/sec)"
+    ],
+    "assumptions": [
+      "The ladder stays in contact with the wall and the ground",
+      "The balloon is a perfect sphere"
+    ]
+  },
+  "pedagogical": {
+    "pattern": "Step-through worked example",
+    "teachingStrategy": "Predict, then reveal one labeling step at a time",
+    "keyQuestions": [
+      "Which quantities change as time passes, and which stay constant?",
+      "Why is the base labeled b even though the problem says it is 6 feet from the wall?",
+      "What does the direction of each arrow tell you about the sign of the rate?"
+    ],
+    "commonMisconceptions": [
+      "Writing a value that is true at only one instant (such as h = 8) on the diagram as if it were a constant",
+      "Giving a shrinking quantity a positive rate",
+      "Substituting numbers before differentiating"
+    ],
+    "assessmentOpportunities": [
+      "Students predict what each step will add before clicking Next",
+      "Students label a new related rates scenario using the same four categories"
+    ]
+  },
+  "chapter": "14-related-rates-and-linear-approximation"
+}

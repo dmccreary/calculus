@@ -81,5 +81,8 @@
     "limitations": [
         "Does not show left-sided approach (h negative)",
         "Limited to polynomial function x^2"
-    ]
+    ],
+    "search": {
+        "showcase": true
+    }
 }
