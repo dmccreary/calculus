@@ -1,7 +1,7 @@
 ---
 title: L'Hospital's Rule Visualizer
 description: Interactive visualization showing how L'Hospital's Rule transforms indeterminate limits by comparing the original ratio with the ratio of derivatives.
-image: /sims/lhospitals-rule-visualizer/lhospitals-rule-visualizer.png
+image: sims/lhospitals-rule-visualizer/lhospitals-rule-visualizer.png
 og:image: /sims/lhospitals-rule-visualizer/lhospitals-rule-visualizer.png
 twitter:image: /sims/lhospitals-rule-visualizer/lhospitals-rule-visualizer.png
 quality_score: 85

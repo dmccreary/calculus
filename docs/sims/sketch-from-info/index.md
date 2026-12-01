@@ -2,7 +2,7 @@
 title: Sketch from Derivative Info
 description: Students construct function graphs given only derivative information, translating algebraic conditions into visual representations.
 quality_score: 90
-image: /sims/sketch-from-info/sketch-from-info.png
+image: sims/sketch-from-info/sketch-from-info.png
 og:image: /sims/sketch-from-info/sketch-from-info.png
 twitter:image: /sims/sketch-from-info/sketch-from-info.png
 social:

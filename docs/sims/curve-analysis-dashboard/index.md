@@ -2,7 +2,7 @@
 title: Curve Analysis Dashboard
 description: Complete interactive visualization showing how to fully analyze a function using derivatives, including critical points, inflection points, concavity, and increasing/decreasing intervals.
 quality_score: 90
-image: /sims/curve-analysis-dashboard/curve-analysis-dashboard.png
+image: sims/curve-analysis-dashboard/curve-analysis-dashboard.png
 og:image: /sims/curve-analysis-dashboard/curve-analysis-dashboard.png
 twitter:image: /sims/curve-analysis-dashboard/curve-analysis-dashboard.png
 social:

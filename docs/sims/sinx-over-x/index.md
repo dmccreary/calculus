@@ -1,7 +1,9 @@
 ---
 title: Sin(x)/x Visualization
 description: Understand the fundamental trigonometric limit using unit circle and graph visualizations
-image: /sims/sinx-over-x/sinx-over-x.png
+image: sims/sinx-over-x/sinx-over-x.png
+social:
+   cards: false
 ---
 
 # Sin(x)/x Visualization

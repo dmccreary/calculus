@@ -1,7 +1,9 @@
 ---
 title: Derivative of Inverse Functions
 description: Interactive visualization showing geometrically why the derivative of an inverse function equals the reciprocal of the original derivative.
-image: /sims/inverse-derivative/inverse-derivative.png
+image: sims/inverse-derivative/inverse-derivative.png
+social:
+   cards: false
 ---
 
 # Derivative of Inverse Functions

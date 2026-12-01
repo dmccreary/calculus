@@ -2,7 +2,7 @@
 title: Marginal Cost Analyzer
 description: Interactive MicroSim that calculates and interprets marginal cost as the derivative of the cost function, comparing it to actual cost differences across different cost models.
 quality_score: 90
-image: /sims/marginal-cost-analyzer/marginal-cost-analyzer.png
+image: sims/marginal-cost-analyzer/marginal-cost-analyzer.png
 og:image: /sims/marginal-cost-analyzer/marginal-cost-analyzer.png
 twitter:image: /sims/marginal-cost-analyzer/marginal-cost-analyzer.png
 social:

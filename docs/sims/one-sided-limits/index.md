@@ -1,7 +1,9 @@
 ---
 title: One-Sided Limits Comparison
 description: Compare left-hand and right-hand limits to determine whether a two-sided limit exists
-image: /sims/one-sided-limits/one-sided-limits.png
+image: sims/one-sided-limits/one-sided-limits.png
+social:
+   cards: false
 ---
 
 # One-Sided Limits Comparison

@@ -2,7 +2,7 @@
 title: Profit Optimizer
 description: Interactive MicroSim showing the relationship between revenue, cost, and profit functions to help students understand optimal production levels.
 quality_score: 85
-image: /sims/profit-optimizer/profit-optimizer.png
+image: sims/profit-optimizer/profit-optimizer.png
 og:image: /sims/profit-optimizer/profit-optimizer.png
 twitter:image: /sims/profit-optimizer/profit-optimizer.png
 social:

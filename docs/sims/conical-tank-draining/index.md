@@ -1,7 +1,9 @@
 ---
 title: Conical Tank Draining
 description: Interactive visualization of related rates for water draining from a conical tank, showing similar triangles relationship between radius and height
-image: /sims/conical-tank-draining/conical-tank-draining.png
+image: sims/conical-tank-draining/conical-tank-draining.png
+social:
+   cards: false
 ---
 
 # Conical Tank Draining

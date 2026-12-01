@@ -1,7 +1,7 @@
 ---
 title: Mean Value Theorem Explorer
 description: Interactive visualization of the Mean Value Theorem showing secant lines, tangent lines, and the values of c where the theorem is satisfied.
-image: /sims/mvt-explorer/mvt-explorer.png
+image: sims/mvt-explorer/mvt-explorer.png
 og:image: /sims/mvt-explorer/mvt-explorer.png
 twitter:image: /sims/mvt-explorer/mvt-explorer.png
 quality_score: 85

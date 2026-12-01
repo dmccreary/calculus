@@ -2,7 +2,7 @@
 title: Product Rule Visualization
 description: Interactive geometric visualization of the product rule showing why d(fg) = f*dg + g*df has two terms using area interpretation
 quality_score: 90
-image: /sims/product-rule-viz/product-rule-viz.png
+image: sims/product-rule-viz/product-rule-viz.png
 og:image: /sims/product-rule-viz/product-rule-viz.png
 twitter:image: /sims/product-rule-viz/product-rule-viz.png
 social:

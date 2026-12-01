@@ -2,7 +2,7 @@
 title: Function Machine
 description: An interactive MicroSim demonstrating how functions process inputs to produce exactly one output, reinforcing the fundamental definition of a function.
 quality_score: 85
-image: /sims/function-machine/function-machine.png
+image: sims/function-machine/function-machine.png
 og:image: /sims/function-machine/function-machine.png
 twitter:image: /sims/function-machine/function-machine.png
 social:

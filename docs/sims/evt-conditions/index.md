@@ -2,7 +2,7 @@
 title: EVT Conditions Explorer
 description: Interactive visualization showing why the Extreme Value Theorem requires both continuity and a closed interval, with counterexamples demonstrating failure modes.
 quality_score: 85
-image: /sims/evt-conditions/evt-conditions.png
+image: sims/evt-conditions/evt-conditions.png
 og:image: /sims/evt-conditions/evt-conditions.png
 twitter:image: /sims/evt-conditions/evt-conditions.png
 social:

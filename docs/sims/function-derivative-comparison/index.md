@@ -2,7 +2,7 @@
 title: Function and Derivative Comparison
 description: Interactive side-by-side visualization showing a function and its derivative with synchronized point, tangent line, and value displays to help students analyze the relationship between a function and its rate of change.
 quality_score: 90
-image: /sims/function-derivative-comparison/function-derivative-comparison.png
+image: sims/function-derivative-comparison/function-derivative-comparison.png
 og:image: /sims/function-derivative-comparison/function-derivative-comparison.png
 twitter:image: /sims/function-derivative-comparison/function-derivative-comparison.png
 social:

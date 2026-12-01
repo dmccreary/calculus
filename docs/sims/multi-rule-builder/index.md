@@ -2,7 +2,7 @@
 title: Multi-Rule Derivative Builder
 description: An interactive step-by-step tool that shows how multiple derivative rules combine to differentiate complex functions, building procedural knowledge and metacognitive awareness.
 quality_score: 92
-image: /sims/multi-rule-builder/multi-rule-builder.png
+image: sims/multi-rule-builder/multi-rule-builder.png
 og:image: /sims/multi-rule-builder/multi-rule-builder.png
 twitter:image: /sims/multi-rule-builder/multi-rule-builder.png
 social:

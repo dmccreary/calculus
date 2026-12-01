@@ -1,9 +1,11 @@
 ---
 title: Timeline of Calculus History
 description: An interactive timeline showing 2300 years of calculus development, from Ancient Greek mathematicians to modern AI-assisted learning.
-image: /calculus/sims/timeline/timeline.png
+image: sims/timeline/timeline.png
 og:image: /calculus/sims/timeline/timeline.png
 quality_score: 85
+social:
+   cards: false
 ---
 
 # Timeline of Calculus History

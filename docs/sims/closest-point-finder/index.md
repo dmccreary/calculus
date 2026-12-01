@@ -2,7 +2,7 @@
 title: Closest Point Finder
 description: An interactive MicroSim that finds the minimum distance from a draggable target point to various curves, demonstrating that at the closest point, the connecting line is perpendicular to the tangent.
 quality_score: 92
-image: /sims/closest-point-finder/closest-point-finder.png
+image: sims/closest-point-finder/closest-point-finder.png
 og:image: /sims/closest-point-finder/closest-point-finder.png
 twitter:image: /sims/closest-point-finder/closest-point-finder.png
 social:

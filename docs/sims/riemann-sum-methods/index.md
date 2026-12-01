@@ -2,7 +2,7 @@
 title: Four Riemann Sum Methods Comparison
 description: Compare left, right, midpoint, and trapezoidal Riemann sum methods to evaluate which provides the best approximation.
 quality_score: 90
-image: /sims/riemann-sum-methods/riemann-sum-methods.png
+image: sims/riemann-sum-methods/riemann-sum-methods.png
 og:image: /sims/riemann-sum-methods/riemann-sum-methods.png
 twitter:image: /sims/riemann-sum-methods/riemann-sum-methods.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Changing Bounds in u-Substitution
 description: Interactive visualization showing how integration bounds transform from x-domain to u-domain during u-substitution, with side-by-side graphs confirming area equality.
-image: /sims/changing-bounds/screenimage.png
+image: sims/changing-bounds/screenimage.png
 og:image: /sims/changing-bounds/screenimage.png
 twitter:image: /sims/changing-bounds/screenimage.png
 quality_score: 85

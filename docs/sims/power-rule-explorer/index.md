@@ -1,7 +1,7 @@
 ---
 title: Power Rule Explorer
 description: Interactive visualization of the power rule showing f(x) = x^n and its derivative f'(x) = nx^(n-1) with synchronized points and tangent lines.
-image: /sims/power-rule-explorer/power-rule-explorer.png
+image: sims/power-rule-explorer/power-rule-explorer.png
 og:image: /sims/power-rule-explorer/power-rule-explorer.png
 twitter:image: /sims/power-rule-explorer/power-rule-explorer.png
 quality_score: 85

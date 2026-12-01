@@ -1,7 +1,7 @@
 ---
 title: dy vs Delta y Comparison
 description: Interactive graph that compares the differential dy (rise along the tangent line) with the actual change Delta y (rise along the curve) for the same step dx, and shows the error between them.
-image: /sims/dy-vs-delta-y-comparison/dy-vs-delta-y-comparison.png
+image: sims/dy-vs-delta-y-comparison/dy-vs-delta-y-comparison.png
 og:image: /sims/dy-vs-delta-y-comparison/dy-vs-delta-y-comparison.png
 twitter:image: /sims/dy-vs-delta-y-comparison/dy-vs-delta-y-comparison.png
 social:

@@ -2,7 +2,7 @@
 title: FTC Part 1 Calculator
 description: Practice applying the Fundamental Theorem of Calculus Part 1 to find derivatives of accumulation functions, with and without chain rule.
 quality_score: 90
-image: /sims/ftc-part1-calculator/ftc-part1-calculator.png
+image: sims/ftc-part1-calculator/ftc-part1-calculator.png
 og:image: /sims/ftc-part1-calculator/ftc-part1-calculator.png
 twitter:image: /sims/ftc-part1-calculator/ftc-part1-calculator.png
 social:

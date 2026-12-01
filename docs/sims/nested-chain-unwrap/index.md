@@ -2,7 +2,7 @@
 title: Nested Chain Rule Unwrap
 description: An interactive visualization of nested function differentiation using the chain rule, showing how to "peel the onion" layer by layer and build up the multiplication chain.
 quality_score: 92
-image: /sims/nested-chain-unwrap/nested-chain-unwrap.png
+image: sims/nested-chain-unwrap/nested-chain-unwrap.png
 og:image: /sims/nested-chain-unwrap/nested-chain-unwrap.png
 twitter:image: /sims/nested-chain-unwrap/nested-chain-unwrap.png
 social:

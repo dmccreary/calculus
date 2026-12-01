@@ -2,7 +2,7 @@
 title: Three Conditions for Continuity Visualized
 description: An interactive MicroSim that helps students explain how each of the three continuity conditions corresponds to visual features of a function graph.
 quality_score: 88
-image: /sims/continuity-conditions/continuity-conditions.png
+image: sims/continuity-conditions/continuity-conditions.png
 og:image: /sims/continuity-conditions/continuity-conditions.png
 twitter:image: /sims/continuity-conditions/continuity-conditions.png
 social:

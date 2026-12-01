@@ -2,7 +2,7 @@
 title: Local Linearity
 description: Interactive MicroSim demonstrating how curves appear linear when zoomed in sufficiently, illustrating the foundation of tangent approximation.
 quality_score: 92
-image: /sims/local-linearity/local-linearity.png
+image: sims/local-linearity/local-linearity.png
 og:image: /sims/local-linearity/local-linearity.png
 twitter:image: /sims/local-linearity/local-linearity.png
 social:

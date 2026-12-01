@@ -2,7 +2,7 @@
 title: Optimization Problem Setup Flowchart
 description: An interactive flowchart showing the step-by-step process for setting up optimization problems in calculus, with hover explanations, click examples, and animated walk-through.
 quality_score: 85
-image: /sims/optimization-flowchart/optimization-flowchart.png
+image: sims/optimization-flowchart/optimization-flowchart.png
 og:image: /sims/optimization-flowchart/optimization-flowchart.png
 twitter:image: /sims/optimization-flowchart/optimization-flowchart.png
 social:

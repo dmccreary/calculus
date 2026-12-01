@@ -2,7 +2,7 @@
 title: Net Signed Area Visualizer
 description: Demonstrates that definite integrals compute net signed area, with regions below the x-axis contributing negatively.
 quality_score: 90
-image: /sims/net-signed-area/net-signed-area.png
+image: sims/net-signed-area/net-signed-area.png
 og:image: /sims/net-signed-area/net-signed-area.png
 twitter:image: /sims/net-signed-area/net-signed-area.png
 social:

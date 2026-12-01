@@ -1,7 +1,9 @@
 ---
 title: Two Moving Objects Distance
 description: Interactive visualization examining how the rate of distance change between two moving objects depends on their positions and velocities
-image: /sims/two-moving-objects-distance/two-moving-objects-distance.png
+image: sims/two-moving-objects-distance/two-moving-objects-distance.png
+social:
+   cards: false
 ---
 
 # Two Moving Objects Distance

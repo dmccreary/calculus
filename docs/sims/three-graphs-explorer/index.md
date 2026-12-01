@@ -2,7 +2,7 @@
 title: Three Connected Graphs Explorer
 description: Interactive visualization showing f(x), f'(x), and f''(x) simultaneously with synchronized cursor to examine relationships between a function and its derivatives.
 quality_score: 85
-image: /sims/three-graphs-explorer/three-graphs-explorer.png
+image: sims/three-graphs-explorer/three-graphs-explorer.png
 og:image: /sims/three-graphs-explorer/three-graphs-explorer.png
 twitter:image: /sims/three-graphs-explorer/three-graphs-explorer.png
 social:

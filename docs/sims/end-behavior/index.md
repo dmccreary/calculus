@@ -2,7 +2,7 @@
 title: End Behavior Explorer
 description: Interactive MicroSim for examining how leading term characteristics determine the end behavior of polynomial and rational functions.
 quality_score: 90
-image: /sims/end-behavior/end-behavior.png
+image: sims/end-behavior/end-behavior.png
 og:image: /sims/end-behavior/end-behavior.png
 twitter:image: /sims/end-behavior/end-behavior.png
 social:

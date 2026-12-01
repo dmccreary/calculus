@@ -2,7 +2,7 @@
 title: Asymptote Behavior Visualization
 description: Interactive visualization showing how rational functions behave near vertical asymptotes and as x approaches infinity, featuring Delta the robot traveling along curves.
 quality_score: 85
-image: /sims/asymptote-behavior/asymptote-behavior.png
+image: sims/asymptote-behavior/asymptote-behavior.png
 og:image: /sims/asymptote-behavior/asymptote-behavior.png
 twitter:image: /sims/asymptote-behavior/asymptote-behavior.png
 social:

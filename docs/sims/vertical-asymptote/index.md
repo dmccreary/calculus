@@ -2,7 +2,7 @@
 title: Vertical Asymptote Explorer
 description: Interactive visualization showing how one-sided limits determine function behavior near vertical asymptotes, with animated approach points and direction arrows.
 quality_score: 90
-image: /sims/vertical-asymptote/vertical-asymptote.png
+image: sims/vertical-asymptote/vertical-asymptote.png
 og:image: /sims/vertical-asymptote/vertical-asymptote.png
 twitter:image: /sims/vertical-asymptote/vertical-asymptote.png
 social:

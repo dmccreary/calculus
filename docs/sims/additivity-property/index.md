@@ -2,7 +2,7 @@
 title: Additivity Property Visualization
 description: Demonstrates how the area under a curve can be split into sub-regions that sum to the total, illustrating the additivity property of definite integrals.
 quality_score: 90
-image: /sims/additivity-property/additivity-property.png
+image: sims/additivity-property/additivity-property.png
 og:image: /sims/additivity-property/additivity-property.png
 twitter:image: /sims/additivity-property/additivity-property.png
 social:

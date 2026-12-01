@@ -2,7 +2,7 @@
 title: Inverse Trig Derivatives Quiz
 description: Interactive flashcard-style quiz to help students memorize and apply the six inverse trigonometric derivative formulas with immediate feedback and mastery tracking.
 quality_score: 90
-image: /sims/inverse-trig-derivatives-quiz/inverse-trig-derivatives-quiz.png
+image: sims/inverse-trig-derivatives-quiz/inverse-trig-derivatives-quiz.png
 og:image: /sims/inverse-trig-derivatives-quiz/inverse-trig-derivatives-quiz.png
 twitter:image: /sims/inverse-trig-derivatives-quiz/inverse-trig-derivatives-quiz.png
 social:

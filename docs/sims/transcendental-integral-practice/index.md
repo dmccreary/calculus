@@ -1,7 +1,7 @@
 ---
 title: Transcendental Integral Practice
 description: Interactive practice with transcendental integrals including trig, exponential, logarithmic, and inverse trig functions with immediate feedback and step-by-step guidance.
-image: /sims/transcendental-integral-practice/transcendental-integral-practice.png
+image: sims/transcendental-integral-practice/transcendental-integral-practice.png
 og:image: /sims/transcendental-integral-practice/transcendental-integral-practice.png
 twitter:image: /sims/transcendental-integral-practice/transcendental-integral-practice.png
 quality_score: 90

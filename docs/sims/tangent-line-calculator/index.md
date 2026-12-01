@@ -2,7 +2,7 @@
 title: Tangent Line Calculator
 description: Given a function and a point, this MicroSim shows the step-by-step calculation of the tangent line equation, connecting symbolic and graphical representations.
 quality_score: 90
-image: /sims/tangent-line-calculator/tangent-line-calculator.png
+image: sims/tangent-line-calculator/tangent-line-calculator.png
 og:image: /sims/tangent-line-calculator/tangent-line-calculator.png
 twitter:image: /sims/tangent-line-calculator/tangent-line-calculator.png
 social:

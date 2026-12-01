@@ -1,7 +1,7 @@
 ---
 title: Derivative from Graph
 description: Practice estimating derivatives by drawing tangent lines on curves and comparing your estimated slope to the actual derivative value.
-image: /sims/derivative-from-graph/derivative-from-graph.png
+image: sims/derivative-from-graph/derivative-from-graph.png
 og:image: /sims/derivative-from-graph/derivative-from-graph.png
 twitter:image: /sims/derivative-from-graph/derivative-from-graph.png
 quality_score: 85

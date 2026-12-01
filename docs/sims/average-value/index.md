@@ -1,7 +1,7 @@
 ---
 title: Average Value of a Function
 description: Interactive visualization showing the average value of a function as the height of a rectangle with equal area to the region under the curve.
-image: /sims/average-value/average-value.png
+image: sims/average-value/average-value.png
 og:image: /sims/average-value/average-value.png
 twitter:image: /sims/average-value/average-value.png
 quality_score: 85

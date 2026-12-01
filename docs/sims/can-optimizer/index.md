@@ -2,7 +2,7 @@
 title: Can Optimizer
 description: An interactive MicroSim demonstrating optimization by exploring how cylinder radius affects surface area for a fixed volume, helping students calculate optimal can dimensions.
 quality_score: 92
-image: /sims/can-optimizer/can-optimizer.png
+image: sims/can-optimizer/can-optimizer.png
 og:image: /sims/can-optimizer/can-optimizer.png
 twitter:image: /sims/can-optimizer/can-optimizer.png
 social:

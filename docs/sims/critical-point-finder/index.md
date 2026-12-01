@@ -1,7 +1,7 @@
 ---
 title: Critical Point Finder
 description: Interactive MicroSim to help students identify critical points by finding where f'(x) = 0 or f'(x) does not exist, with step-by-step solutions.
-image: /sims/critical-point-finder/critical-point-finder.png
+image: sims/critical-point-finder/critical-point-finder.png
 og:image: /sims/critical-point-finder/critical-point-finder.png
 twitter:image: /sims/critical-point-finder/critical-point-finder.png
 quality_score: 85

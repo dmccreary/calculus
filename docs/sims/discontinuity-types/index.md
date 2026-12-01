@@ -2,7 +2,7 @@
 title: Discontinuity Classification
 description: An interactive MicroSim for classifying discontinuities by analyzing limit behavior at specific points, featuring both a gallery view of all four types and a quiz mode for practice.
 quality_score: 90
-image: /sims/discontinuity-types/discontinuity-types.png
+image: sims/discontinuity-types/discontinuity-types.png
 og:image: /sims/discontinuity-types/discontinuity-types.png
 twitter:image: /sims/discontinuity-types/discontinuity-types.png
 social:

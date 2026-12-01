@@ -2,7 +2,7 @@
 title: Derivative Information Flow
 description: Interactive diagram showing how information about function behavior flows from the second derivative to the first derivative to the original function, helping students understand the chain of logical implications.
 quality_score: 90
-image: /sims/derivative-info-flow/derivative-info-flow.png
+image: sims/derivative-info-flow/derivative-info-flow.png
 og:image: /sims/derivative-info-flow/derivative-info-flow.png
 twitter:image: /sims/derivative-info-flow/derivative-info-flow.png
 social:

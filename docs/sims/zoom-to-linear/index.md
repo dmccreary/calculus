@@ -1,7 +1,7 @@
 ---
 title: Zoom to Linear
 description: An interactive MicroSim demonstrating that sufficiently zoomed-in views of differentiable functions appear linear, matching the tangent line.
-image: /sims/zoom-to-linear/zoom-to-linear.png
+image: sims/zoom-to-linear/zoom-to-linear.png
 og:image: /sims/zoom-to-linear/zoom-to-linear.png
 twitter:image: /sims/zoom-to-linear/zoom-to-linear.png
 quality_score: 85

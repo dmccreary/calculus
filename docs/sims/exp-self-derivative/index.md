@@ -2,7 +2,7 @@
 title: e^x is Its Own Derivative
 description: Interactive MicroSim demonstrating that the exponential function e^x is unique because its derivative equals the function itself - the tangent slope at any point equals the function value.
 quality_score: 92
-image: /sims/exp-self-derivative/exp-self-derivative.png
+image: sims/exp-self-derivative/exp-self-derivative.png
 og:image: /sims/exp-self-derivative/exp-self-derivative.png
 twitter:image: /sims/exp-self-derivative/exp-self-derivative.png
 social:

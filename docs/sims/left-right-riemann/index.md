@@ -2,7 +2,7 @@
 title: Left vs Right Riemann Sums
 description: Interactive comparison of left and right Riemann sum approximations showing when each method overestimates or underestimates.
 quality_score: 90
-image: /sims/left-right-riemann/left-right-riemann.png
+image: sims/left-right-riemann/left-right-riemann.png
 og:image: /sims/left-right-riemann/left-right-riemann.png
 twitter:image: /sims/left-right-riemann/left-right-riemann.png
 social:

@@ -2,7 +2,7 @@
 title: FTC Part 2 Step-by-Step Evaluator
 description: Walk through the Fundamental Theorem of Calculus Part 2 evaluation process step by step to evaluate definite integrals.
 quality_score: 90
-image: /sims/ftc-part2-evaluator/ftc-part2-evaluator.png
+image: sims/ftc-part2-evaluator/ftc-part2-evaluator.png
 og:image: /sims/ftc-part2-evaluator/ftc-part2-evaluator.png
 twitter:image: /sims/ftc-part2-evaluator/ftc-part2-evaluator.png
 social:

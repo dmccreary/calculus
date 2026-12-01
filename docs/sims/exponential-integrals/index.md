@@ -1,7 +1,7 @@
 ---
 title: Exponential Integrals
 description: Interactive visualization demonstrating how the integral of a^x depends on the base a and why dividing by ln(a) is necessary.
-image: /sims/exponential-integrals/exponential-integrals.png
+image: sims/exponential-integrals/exponential-integrals.png
 og:image: /sims/exponential-integrals/exponential-integrals.png
 twitter:image: /sims/exponential-integrals/exponential-integrals.png
 quality_score: 85

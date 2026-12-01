@@ -2,7 +2,7 @@
 title: Linear Approximation Error
 description: Assess the accuracy of linear approximations by comparing the approximation to the actual function value and understanding how error varies with distance from the base point.
 quality_score: 90
-image: /sims/linear-approx-error/linear-approx-error.png
+image: sims/linear-approx-error/linear-approx-error.png
 og:image: /sims/linear-approx-error/linear-approx-error.png
 twitter:image: /sims/linear-approx-error/linear-approx-error.png
 social:

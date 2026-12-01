@@ -2,7 +2,7 @@
 title: Piecewise Continuity Explorer
 description: Interactive MicroSim for determining whether piecewise functions are continuous at boundary points by checking all three conditions for continuity.
 quality_score: 90
-image: /sims/piecewise-continuity/piecewise-continuity.png
+image: sims/piecewise-continuity/piecewise-continuity.png
 og:image: /sims/piecewise-continuity/piecewise-continuity.png
 twitter:image: /sims/piecewise-continuity/piecewise-continuity.png
 social:

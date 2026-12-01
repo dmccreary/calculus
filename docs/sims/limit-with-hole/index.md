@@ -1,7 +1,9 @@
 ---
 title: Limit Visualization with Hole
 description: Interactive visualization showing how function values approach a limit even when the function has a hole at that point
-image: /sims/limit-with-hole/limit-with-hole.png
+image: sims/limit-with-hole/limit-with-hole.png
+social:
+   cards: false
 ---
 
 # Limit Visualization with Hole

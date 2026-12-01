@@ -1,7 +1,7 @@
 ---
 title: Balloon Inflation Simulator
 description: An interactive MicroSim that helps students compare how the rate of radius change varies with different radii and volume flow rates, discovering the inverse relationship between dr/dt and r squared.
-image: /sims/balloon-inflation-simulator/balloon-inflation-simulator.png
+image: sims/balloon-inflation-simulator/balloon-inflation-simulator.png
 og:image: /sims/balloon-inflation-simulator/balloon-inflation-simulator.png
 twitter:image: /sims/balloon-inflation-simulator/balloon-inflation-simulator.png
 quality_score: 85

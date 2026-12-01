@@ -1,7 +1,9 @@
 ---
 title: Factoring Technique for Limits
 description: Visualize how factoring and canceling common factors reveals limit values
-image: /sims/factoring-limits/factoring-limits.png
+image: sims/factoring-limits/factoring-limits.png
+social:
+   cards: false
 ---
 
 # Factoring Technique for Limits

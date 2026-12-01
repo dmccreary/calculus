@@ -2,7 +2,7 @@
 title: Complete Curve Sketch
 description: Interactive MicroSim demonstrating the complete curve sketching process, building graphs step-by-step with intercepts, asymptotes, extrema, and concavity.
 quality_score: 85
-image: /sims/complete-curve-sketch/complete-curve-sketch.png
+image: sims/complete-curve-sketch/complete-curve-sketch.png
 og:image: /sims/complete-curve-sketch/complete-curve-sketch.png
 twitter:image: /sims/complete-curve-sketch/complete-curve-sketch.png
 social:

@@ -1,7 +1,9 @@
 ---
 title: Motion Analysis
 description: Interactive visualization showing the relationship between position, velocity, and acceleration for a moving object with synchronized graphs and animated particle.
-image: /sims/motion-analysis/motion-analysis.png
+image: sims/motion-analysis/motion-analysis.png
+social:
+   cards: false
 ---
 
 # Motion Analysis: Position, Velocity, and Acceleration

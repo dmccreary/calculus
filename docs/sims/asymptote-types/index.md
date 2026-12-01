@@ -2,7 +2,7 @@
 title: All Three Asymptote Types
 description: Interactive comparison of vertical, horizontal, and oblique asymptotes showing their defining characteristics and behavior.
 quality_score: 92
-image: /sims/asymptote-types/asymptote-types.png
+image: sims/asymptote-types/asymptote-types.png
 og:image: /sims/asymptote-types/asymptote-types.png
 twitter:image: /sims/asymptote-types/asymptote-types.png
 social:

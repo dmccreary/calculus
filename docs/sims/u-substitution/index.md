@@ -1,7 +1,7 @@
 ---
 title: u-Substitution Steps
 description: Interactive step-by-step guide to applying u-substitution for evaluating integrals with color-coded tracking of u and du through each transformation.
-image: /sims/u-substitution/screenimage.png
+image: sims/u-substitution/screenimage.png
 og:image: /sims/u-substitution/screenimage.png
 twitter:image: /sims/u-substitution/screenimage.png
 quality_score: 85

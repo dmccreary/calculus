@@ -1,10 +1,12 @@
 ---
 title: college placement Calculus
 description: An interactive intelligent college placement Calculus textbook that is designed to maximize the odds that you will get college credits.
-image: /img/cover.png
+image: img/cover.png
 og:image: /img/cover.png
 toc:
     - hide
+social:
+   cards: false
 ---
 # Calculus
 <style>

@@ -2,7 +2,7 @@
 title: FTC Connection Visualization
 description: Visualize how FTC Part 1 and Part 2 are two sides of the same relationship between differentiation and integration.
 quality_score: 90
-image: /sims/ftc-connection/ftc-connection.png
+image: sims/ftc-connection/ftc-connection.png
 og:image: /sims/ftc-connection/ftc-connection.png
 twitter:image: /sims/ftc-connection/ftc-connection.png
 social:

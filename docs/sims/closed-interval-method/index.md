@@ -2,7 +2,7 @@
 title: Closed Interval Method
 description: Interactive MicroSim demonstrating the Closed Interval Method for finding absolute extrema on closed intervals through a step-by-step guided process.
 quality_score: 90
-image: /sims/closed-interval-method/closed-interval-method.png
+image: sims/closed-interval-method/closed-interval-method.png
 og:image: /sims/closed-interval-method/closed-interval-method.png
 twitter:image: /sims/closed-interval-method/closed-interval-method.png
 social:

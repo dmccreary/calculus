@@ -1,7 +1,7 @@
 ---
 title: Zero Times Infinity Converter
 description: Interactive flowchart for converting a 0 times infinity limit into a quotient for L'Hospital's Rule. Students choose which factor to flip into the denominator and see whether the derivatives get simpler or messier.
-image: /sims/zero-times-infinity-converter/zero-times-infinity-converter.png
+image: sims/zero-times-infinity-converter/zero-times-infinity-converter.png
 og:image: /sims/zero-times-infinity-converter/zero-times-infinity-converter.png
 twitter:image: /sims/zero-times-infinity-converter/zero-times-infinity-converter.png
 social:

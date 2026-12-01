@@ -1,8 +1,10 @@
 ---
 title: Non-Differentiable Points Gallery
 description: Interactive gallery showing the three types of non-differentiable points with animated secant lines approaching from both sides
-image: /sims/non-differentiable-gallery/non-differentiable-gallery.png
+image: sims/non-differentiable-gallery/non-differentiable-gallery.png
 quality_score: 85
+social:
+   cards: false
 ---
 
 # Non-Differentiable Points Gallery

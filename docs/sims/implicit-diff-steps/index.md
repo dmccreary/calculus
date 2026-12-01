@@ -1,7 +1,7 @@
 ---
 title: Implicit Differentiation Steps
 description: Interactive step-by-step visualization of the implicit differentiation process with color-coded terms showing the chain rule application to find dy/dx.
-image: /sims/implicit-diff-steps/implicit-diff-steps.png
+image: sims/implicit-diff-steps/implicit-diff-steps.png
 og:image: /sims/implicit-diff-steps/implicit-diff-steps.png
 twitter:image: /sims/implicit-diff-steps/implicit-diff-steps.png
 quality_score: 85

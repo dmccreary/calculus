@@ -2,7 +2,7 @@
 title: Global vs Local Extrema Visualizer
 description: Interactive MicroSim helping students distinguish between global and local maxima/minima on function graphs, with adjustable intervals and quiz mode.
 quality_score: 92
-image: /sims/extrema-types/extrema-types.png
+image: sims/extrema-types/extrema-types.png
 og:image: /sims/extrema-types/extrema-types.png
 twitter:image: /sims/extrema-types/extrema-types.png
 social:

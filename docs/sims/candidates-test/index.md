@@ -2,7 +2,7 @@
 title: Candidates Test Calculator
 description: An interactive step-by-step guide through the closed interval method for finding global extrema on closed intervals.
 quality_score: 90
-image: /sims/candidates-test/candidates-test.png
+image: sims/candidates-test/candidates-test.png
 og:image: /sims/candidates-test/candidates-test.png
 twitter:image: /sims/candidates-test/candidates-test.png
 social:

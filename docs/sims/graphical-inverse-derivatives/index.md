@@ -1,7 +1,9 @@
 ---
 title: Graphical Inverse Derivatives
 description: Interactive visualization showing the relationship between a function and its inverse, with tangent lines demonstrating the reciprocal slope property.
-image: /sims/graphical-inverse-derivatives/screenimage.png
+image: sims/graphical-inverse-derivatives/graphical-inverse-derivatives.png
+social:
+   cards: false
 ---
 
 # Graphical Inverse Derivatives

@@ -2,7 +2,7 @@
 title: Trig Integral Reference
 description: Interactive reference showing all six basic trig integrals with visual connections to their derivatives, including quiz mode for self-testing.
 quality_score: 90
-image: /sims/trig-integral-reference/trig-integral-reference.png
+image: sims/trig-integral-reference/trig-integral-reference.png
 og:image: /sims/trig-integral-reference/trig-integral-reference.png
 twitter:image: /sims/trig-integral-reference/trig-integral-reference.png
 social:

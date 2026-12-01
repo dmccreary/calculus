@@ -2,7 +2,7 @@
 title: Accumulation Function Explorer
 description: Visualize how the accumulation function F(x) = integral from a to x of f(t) dt grows as x moves across the interval.
 quality_score: 90
-image: /sims/accumulation-function/accumulation-function.png
+image: sims/accumulation-function/accumulation-function.png
 og:image: /sims/accumulation-function/accumulation-function.png
 twitter:image: /sims/accumulation-function/accumulation-function.png
 social:

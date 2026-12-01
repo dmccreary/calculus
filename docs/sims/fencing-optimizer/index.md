@@ -1,7 +1,7 @@
 ---
 title: Fencing Problem Optimizer
 description: An interactive MicroSim for visualizing and solving the classic fencing optimization problem where students maximize the area of a rectangular field bounded by a river on one side.
-image: /sims/fencing-optimizer/fencing-optimizer.png
+image: sims/fencing-optimizer/fencing-optimizer.png
 og:image: /sims/fencing-optimizer/fencing-optimizer.png
 twitter:image: /sims/fencing-optimizer/fencing-optimizer.png
 quality_score: 85

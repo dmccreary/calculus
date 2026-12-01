@@ -1,7 +1,9 @@
 ---
 title: Secant Lines Approaching Tangent Line
 description: Interactive visualization showing how secant lines approach the tangent line as h approaches 0, demonstrating the limit definition of the derivative
-image: /sims/secant-to-tangent/secant-to-tangent.png
+image: sims/secant-to-tangent/secant-to-tangent.png
+social:
+   cards: false
 ---
 
 # Secant Lines Approaching Tangent Line

@@ -2,7 +2,7 @@
 title: Box Volume Optimizer
 description: Interactive MicroSim demonstrating how cutting squares from cardboard corners affects the volume of the resulting box. Students examine the optimization problem V(x) = x(L-2x)(W-2x).
 quality_score: 92
-image: /sims/box-optimizer/box-optimizer.png
+image: sims/box-optimizer/box-optimizer.png
 og:image: /sims/box-optimizer/box-optimizer.png
 twitter:image: /sims/box-optimizer/box-optimizer.png
 social:

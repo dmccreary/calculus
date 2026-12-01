@@ -2,7 +2,7 @@
 title: Average Rate of Change Explorer
 description: An interactive MicroSim that allows students to explore average rate of change by dragging two points along a curve and observing the secant line and slope calculation update in real-time.
 quality_score: 90
-image: /sims/average-rate-change/screenimage.png
+image: sims/average-rate-change/average-rate-change.png
 og:image: /sims/average-rate-change/screenimage.png
 twitter:image: /sims/average-rate-change/screenimage.png
 social:

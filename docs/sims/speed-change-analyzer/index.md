@@ -2,7 +2,7 @@
 title: Speed Change Analyzer
 description: Interactive MicroSim showing when an object speeds up vs slows down based on the signs of velocity and acceleration, with three synchronized graphs and a sign comparison table.
 quality_score: 92
-image: /sims/speed-change-analyzer/speed-change-analyzer.png
+image: sims/speed-change-analyzer/speed-change-analyzer.png
 og:image: /sims/speed-change-analyzer/speed-change-analyzer.png
 twitter:image: /sims/speed-change-analyzer/speed-change-analyzer.png
 social:

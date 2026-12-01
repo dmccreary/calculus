@@ -1,7 +1,7 @@
 ---
 title: Differentiation Rule Selector
 description: An interactive decision tree that helps students choose the appropriate differentiation rule by evaluating function structure through guided questions.
-image: /sims/rule-selector/rule-selector.png
+image: sims/rule-selector/rule-selector.png
 og:image: /sims/rule-selector/rule-selector.png
 twitter:image: /sims/rule-selector/rule-selector.png
 quality_score: 85

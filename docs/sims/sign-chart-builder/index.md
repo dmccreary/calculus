@@ -1,7 +1,7 @@
 ---
 title: Sign Chart Builder
 description: Construct sign charts for derivatives to determine intervals of increase and decrease by placing critical points and evaluating derivative signs in each interval.
-image: /sims/sign-chart-builder/sign-chart-builder.png
+image: sims/sign-chart-builder/sign-chart-builder.png
 og:image: /sims/sign-chart-builder/sign-chart-builder.png
 twitter:image: /sims/sign-chart-builder/sign-chart-builder.png
 quality_score: 85

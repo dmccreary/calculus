@@ -1,7 +1,7 @@
 ---
 title: ln(x) as Area Under 1/t
 description: Interactive visualization showing the natural logarithm as the accumulated area under the curve y = 1/t from t = 1 to t = x.
-image: /sims/ln-as-area/ln-as-area.png
+image: sims/ln-as-area/ln-as-area.png
 og:image: /sims/ln-as-area/ln-as-area.png
 twitter:image: /sims/ln-as-area/ln-as-area.png
 quality_score: 85

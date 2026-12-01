@@ -2,7 +2,7 @@
 title: Sigma Notation Visualizer
 description: Interactive MicroSim that helps students understand sigma notation by expanding sums and calculating totals step by step.
 quality_score: 90
-image: /sims/sigma-notation-visualizer/sigma-notation-visualizer.png
+image: sims/sigma-notation-visualizer/sigma-notation-visualizer.png
 og:image: /sims/sigma-notation-visualizer/sigma-notation-visualizer.png
 twitter:image: /sims/sigma-notation-visualizer/sigma-notation-visualizer.png
 social:

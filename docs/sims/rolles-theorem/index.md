@@ -1,7 +1,7 @@
 ---
 title: Rolle's Theorem Visualizer
 description: Interactive visualization of Rolle's Theorem showing functions with equal endpoint values and the guaranteed existence of horizontal tangent lines at critical points.
-image: /sims/rolles-theorem/rolles-theorem.png
+image: sims/rolles-theorem/rolles-theorem.png
 og:image: /sims/rolles-theorem/rolles-theorem.png
 twitter:image: /sims/rolles-theorem/rolles-theorem.png
 quality_score: 85

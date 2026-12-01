@@ -2,7 +2,7 @@
 title: Verification Methods Comparison
 description: An interactive MicroSim that helps students judge which verification method (Second Derivative Test, First Derivative Test, or Endpoint Comparison) is most appropriate for different optimization scenarios.
 quality_score: 90
-image: /sims/verification-methods/verification-methods.png
+image: sims/verification-methods/verification-methods.png
 og:image: /sims/verification-methods/verification-methods.png
 twitter:image: /sims/verification-methods/verification-methods.png
 social:

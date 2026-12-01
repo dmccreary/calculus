@@ -1,7 +1,9 @@
 ---
 title: Marginal Analysis Calculator
 description: Interactive visualization for calculating and interpreting marginal cost, revenue, and profit for economic decision-making using derivatives
-image: /sims/marginal-analysis-calculator/marginal-analysis-calculator.png
+image: sims/marginal-analysis-calculator/marginal-analysis-calculator.png
+social:
+   cards: false
 ---
 
 # Marginal Analysis Calculator

@@ -1,7 +1,7 @@
 ---
 title: Chain Rule Steps
 description: Interactive step-by-step guide to applying the chain rule for differentiating composite functions with color-coded visualization of inside and outside functions.
-image: /sims/chain-rule-steps/chain-rule-steps.png
+image: sims/chain-rule-steps/chain-rule-steps.png
 og:image: /sims/chain-rule-steps/chain-rule-steps.png
 twitter:image: /sims/chain-rule-steps/chain-rule-steps.png
 quality_score: 85

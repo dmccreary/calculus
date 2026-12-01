@@ -1,7 +1,7 @@
 ---
 title: First vs Second Derivative Test Comparison
 description: An interactive MicroSim comparing the First Derivative Test and Second Derivative Test methods for classifying critical points of functions.
-image: /sims/derivative-tests-comparison/derivative-tests-comparison.png
+image: sims/derivative-tests-comparison/derivative-tests-comparison.png
 og:image: /sims/derivative-tests-comparison/derivative-tests-comparison.png
 twitter:image: /sims/derivative-tests-comparison/derivative-tests-comparison.png
 quality_score: 85

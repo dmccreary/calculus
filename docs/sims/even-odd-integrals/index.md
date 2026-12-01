@@ -1,7 +1,7 @@
 ---
 title: Even and Odd Function Integral Symmetry
 description: Interactive visualization showing how symmetry properties of even and odd functions affect definite integrals over symmetric intervals.
-image: /sims/even-odd-integrals/even-odd-integrals.png
+image: sims/even-odd-integrals/even-odd-integrals.png
 og:image: /sims/even-odd-integrals/even-odd-integrals.png
 twitter:image: /sims/even-odd-integrals/even-odd-integrals.png
 quality_score: 85

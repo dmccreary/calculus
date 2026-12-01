@@ -1,7 +1,7 @@
 ---
 title: Integration Verifier
 description: Interactive tool to verify integration results by differentiating the proposed antiderivative and comparing to the original integrand.
-image: /sims/integration-verifier/integration-verifier.png
+image: sims/integration-verifier/integration-verifier.png
 og:image: /sims/integration-verifier/integration-verifier.png
 twitter:image: /sims/integration-verifier/integration-verifier.png
 quality_score: 85

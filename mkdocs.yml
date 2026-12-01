@@ -278,6 +278,8 @@ nav:
 
 theme:
   name: material
+  variant: classic
+  custom_dir: overrides
   logo: img/logo-192.png
   favicon: img/favicon.ico
   palette:
@@ -300,7 +302,12 @@ plugins:
   - social
 
 hooks:
-  - plugins/social_override.py
+  - hooks/mkdocs_serve_warning.py
+
+exclude_docs: |
+  **/*TODO*.md
+  **/*image-prompt*.md
+  **/*cover-prompt*.md
 
 markdown_extensions:
   - md_in_html
@@ -321,11 +328,6 @@ extra_javascript:
   - js/extra.js
   - js/mathjax.js
   - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
-
-# Watch these files for changes to trigger a rebuild
-watch:
-  - docs
-  - mkdocs.yml
 
 copyright: Copyright &copy; 2025 Dan McCreary. Licensed under <a href="license/">CC BY-NC-SA 4.0</a> for non-commercial use.
 

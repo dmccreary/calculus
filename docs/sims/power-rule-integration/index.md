@@ -1,7 +1,7 @@
 ---
 title: Power Rule Integration
 description: Interactive visualization showing the relationship between derivative and integral power rules with bidirectional arrows and step-by-step verification.
-image: /sims/power-rule-integration/power-rule-integration.png
+image: sims/power-rule-integration/power-rule-integration.png
 og:image: /sims/power-rule-integration/power-rule-integration.png
 twitter:image: /sims/power-rule-integration/power-rule-integration.png
 quality_score: 85

@@ -1,7 +1,9 @@
 ---
 title: Squeeze Theorem Visualization
 description: Interactive demonstration of how the Squeeze Theorem pins down limit values
-image: /sims/squeeze-theorem/squeeze-theorem.png
+image: sims/squeeze-theorem/squeeze-theorem.png
+social:
+   cards: false
 ---
 
 # Squeeze Theorem Visualization

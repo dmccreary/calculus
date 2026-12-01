@@ -1,7 +1,7 @@
 ---
 title: Related Rates Problem Setup
 description: Step-through diagram showing how to label a related rates problem - letters for changing quantities, numbers for constants, arrows for rates, and the equation that links them - using the ladder and balloon problems.
-image: /sims/related-rates-problem-setup/related-rates-problem-setup.png
+image: sims/related-rates-problem-setup/related-rates-problem-setup.png
 og:image: /sims/related-rates-problem-setup/related-rates-problem-setup.png
 twitter:image: /sims/related-rates-problem-setup/related-rates-problem-setup.png
 social:

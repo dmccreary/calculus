@@ -2,7 +2,7 @@
 title: Second Derivative Explorer
 description: Interactive visualization showing f(x), f'(x), and f''(x) in three synchronized panels to help students analyze how the second derivative relates to the curvature of the original function.
 quality_score: 90
-image: /sims/second-derivative-explorer/second-derivative-explorer.png
+image: sims/second-derivative-explorer/second-derivative-explorer.png
 og:image: /sims/second-derivative-explorer/second-derivative-explorer.png
 twitter:image: /sims/second-derivative-explorer/second-derivative-explorer.png
 social:

@@ -2,7 +2,7 @@
 title: Term by Term Differentiation
 description: An interactive MicroSim showing how polynomial differentiation works term by term, with each term's contribution to the derivative highlighted using the power rule, constant multiple rule, and sum rule.
 quality_score: 85
-image: /sims/term-by-term-diff/term-by-term-diff.png
+image: sims/term-by-term-diff/term-by-term-diff.png
 og:image: /sims/term-by-term-diff/term-by-term-diff.png
 twitter:image: /sims/term-by-term-diff/term-by-term-diff.png
 social:

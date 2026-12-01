@@ -2,7 +2,7 @@
 title: Composite Function Identifier
 description: An interactive MicroSim for training students to recognize composite functions and decompose them into inside (g) and outside (f) functions, preparing them for the chain rule.
 quality_score: 90
-image: /sims/composite-identifier/composite-identifier.png
+image: sims/composite-identifier/composite-identifier.png
 og:image: /sims/composite-identifier/composite-identifier.png
 twitter:image: /sims/composite-identifier/composite-identifier.png
 social:

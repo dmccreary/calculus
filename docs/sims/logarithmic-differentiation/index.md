@@ -1,7 +1,7 @@
 ---
 title: Logarithmic Differentiation
 description: Step-by-step guide through the logarithmic differentiation process with color-coded transformations for products, quotients, and variable exponent functions.
-image: /sims/logarithmic-differentiation/logarithmic-differentiation.png
+image: sims/logarithmic-differentiation/logarithmic-differentiation.png
 og:image: /sims/logarithmic-differentiation/logarithmic-differentiation.png
 twitter:image: /sims/logarithmic-differentiation/logarithmic-differentiation.png
 quality_score: 85

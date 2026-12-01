@@ -2,7 +2,7 @@
 title: Trig Derivative Cycle
 description: Interactive visualization showing the cyclic pattern of trigonometric derivatives where sin cycles through cos, -sin, -cos, and back to sin.
 quality_score: 90
-image: /sims/trig-derivative-cycle/trig-derivative-cycle.png
+image: sims/trig-derivative-cycle/trig-derivative-cycle.png
 og:image: /sims/trig-derivative-cycle/trig-derivative-cycle.png
 twitter:image: /sims/trig-derivative-cycle/trig-derivative-cycle.png
 social:

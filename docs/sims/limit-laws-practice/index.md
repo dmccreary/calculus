@@ -1,7 +1,9 @@
 ---
 title: Limit Laws Practice
 description: Interactive practice problems for applying limit laws to evaluate limits algebraically
-image: /sims/limit-laws-practice/limit-laws-practice.png
+image: sims/limit-laws-practice/limit-laws-practice.png
+social:
+   cards: false
 ---
 
 # Limit Laws Practice

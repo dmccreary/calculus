@@ -2,7 +2,7 @@
 title: Implicit Tangent Line Explorer
 description: Interactive exploration of tangent lines to curves defined by implicit equations, including circles, ellipses, hyperbolas, and the Folium of Descartes.
 quality_score: 92
-image: /sims/implicit-tangent/implicit-tangent.png
+image: sims/implicit-tangent/implicit-tangent.png
 og:image: /sims/implicit-tangent/implicit-tangent.png
 twitter:image: /sims/implicit-tangent/implicit-tangent.png
 social:

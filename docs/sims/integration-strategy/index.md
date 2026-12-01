@@ -2,7 +2,7 @@
 title: Integration Strategy Decision Flowchart
 description: An interactive decision tree that guides students through choosing the right integration technique based on the structure of the integrand.
 quality_score: 90
-image: /sims/integration-strategy/integration-strategy.png
+image: sims/integration-strategy/integration-strategy.png
 og:image: /sims/integration-strategy/integration-strategy.png
 twitter:image: /sims/integration-strategy/integration-strategy.png
 social:

@@ -2,7 +2,7 @@
 title: Intermediate Value Theorem Visualization
 description: Interactive visualization demonstrating the Intermediate Value Theorem with Delta robot traveling along continuous functions to show guaranteed existence of roots.
 quality_score: 90
-image: /sims/ivt-visualization/ivt-visualization.png
+image: sims/ivt-visualization/ivt-visualization.png
 og:image: /sims/ivt-visualization/ivt-visualization.png
 twitter:image: /sims/ivt-visualization/ivt-visualization.png
 social:

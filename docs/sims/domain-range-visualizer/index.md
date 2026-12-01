@@ -1,7 +1,7 @@
 ---
 title: Domain and Range Visualizer
 description: An interactive MicroSim that helps students interpret domain and range graphically by showing function graphs with highlighted number lines.
-image: /sims/domain-range-visualizer/domain-range-visualizer.png
+image: sims/domain-range-visualizer/domain-range-visualizer.png
 og:image: /sims/domain-range-visualizer/domain-range-visualizer.png
 twitter:image: /sims/domain-range-visualizer/domain-range-visualizer.png
 quality_score: 85

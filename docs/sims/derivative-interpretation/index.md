@@ -2,7 +2,7 @@
 title: Derivative Interpretation Selector
 description: Interactive MicroSim showing the derivative as both slope (graphical) and rate of change (contextual), demonstrating that the derivative is a single concept with multiple interpretations.
 quality_score: 90
-image: /sims/derivative-interpretation/derivative-interpretation.png
+image: sims/derivative-interpretation/derivative-interpretation.png
 og:image: /sims/derivative-interpretation/derivative-interpretation.png
 twitter:image: /sims/derivative-interpretation/derivative-interpretation.png
 social:

@@ -1,7 +1,9 @@
 ---
 title: Ladder Problem Explorer
 description: Interactive visualization of the classic related rates ladder problem, showing how the rate of change of height depends on base position and sliding speed
-image: /sims/ladder-problem-explorer/ladder-problem-explorer.png
+image: sims/ladder-problem-explorer/ladder-problem-explorer.png
+social:
+   cards: false
 ---
 
 # Ladder Problem Explorer

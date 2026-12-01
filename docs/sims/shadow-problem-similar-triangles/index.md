@@ -1,7 +1,7 @@
 ---
 title: Shadow Problem Similar Triangles
 description: Interactive street-lamp diagram that highlights the two similar triangles in a shadow problem and shows how they produce the proportion 15/(x + s) = 6/s.
-image: /sims/shadow-problem-similar-triangles/shadow-problem-similar-triangles.png
+image: sims/shadow-problem-similar-triangles/shadow-problem-similar-triangles.png
 og:image: /sims/shadow-problem-similar-triangles/shadow-problem-similar-triangles.png
 twitter:image: /sims/shadow-problem-similar-triangles/shadow-problem-similar-triangles.png
 social:

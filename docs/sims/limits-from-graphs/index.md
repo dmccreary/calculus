@@ -1,7 +1,9 @@
 ---
 title: Limits from Graphs Practice
 description: Practice reading left-hand, right-hand, and two-sided limits from graphical representations
-image: /sims/limits-from-graphs/limits-from-graphs.png
+image: sims/limits-from-graphs/limits-from-graphs.png
+social:
+   cards: false
 ---
 
 # Limits from Graphs Practice

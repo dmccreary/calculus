@@ -2,7 +2,7 @@
 title: Concavity Explorer
 description: Interactive MicroSim exploring concave up and concave down regions by dragging a point along a curve and observing how the tangent line slope changes in relation to the second derivative.
 quality_score: 90
-image: /sims/concavity-explorer/concavity-explorer.png
+image: sims/concavity-explorer/concavity-explorer.png
 og:image: /sims/concavity-explorer/concavity-explorer.png
 twitter:image: /sims/concavity-explorer/concavity-explorer.png
 social:

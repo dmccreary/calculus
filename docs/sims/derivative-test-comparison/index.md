@@ -2,7 +2,7 @@
 title: Derivative Test Comparison
 description: An interactive comparison tool showing the First and Second Derivative Tests side-by-side, helping students understand when to use each method for classifying critical points.
 quality_score: 92
-image: /sims/derivative-test-comparison/derivative-test-comparison.png
+image: sims/derivative-test-comparison/derivative-test-comparison.png
 og:image: /sims/derivative-test-comparison/derivative-test-comparison.png
 twitter:image: /sims/derivative-test-comparison/derivative-test-comparison.png
 social:

@@ -2,7 +2,7 @@
 title: Direction of Motion Analyzer
 description: Interactive MicroSim analyzing when an object moves in positive vs negative direction based on the sign of velocity, showing how direction changes occur when v(t) = 0.
 quality_score: 90
-image: /sims/direction-of-motion-analyzer/direction-of-motion-analyzer.png
+image: sims/direction-of-motion-analyzer/direction-of-motion-analyzer.png
 og:image: /sims/direction-of-motion-analyzer/direction-of-motion-analyzer.png
 twitter:image: /sims/direction-of-motion-analyzer/direction-of-motion-analyzer.png
 social:

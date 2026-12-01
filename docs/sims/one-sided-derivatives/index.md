@@ -2,7 +2,7 @@
 title: One-Sided Derivatives
 description: Interactive visualization showing how left and right secant lines approach a point, demonstrating when one-sided derivatives match or differ to determine differentiability.
 quality_score: 90
-image: /sims/one-sided-derivatives/one-sided-derivatives.png
+image: sims/one-sided-derivatives/one-sided-derivatives.png
 og:image: /sims/one-sided-derivatives/one-sided-derivatives.png
 twitter:image: /sims/one-sided-derivatives/one-sided-derivatives.png
 social:

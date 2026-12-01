@@ -1,7 +1,9 @@
 ---
 title: Direct Substitution Decision Tree
 description: Interactive flowchart guiding students through the decision process for evaluating limits
-image: /sims/direct-substitution-tree/direct-substitution-tree.png
+image: sims/direct-substitution-tree/direct-substitution-tree.png
+social:
+   cards: false
 ---
 
 # Direct Substitution Decision Tree

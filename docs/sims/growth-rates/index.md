@@ -2,7 +2,7 @@
 title: Growth Rate Comparison
 description: Compare growth rates of logarithmic, polynomial, and exponential functions to understand which dominates as x approaches infinity.
 quality_score: 85
-image: /sims/growth-rates/growth-rates.png
+image: sims/growth-rates/growth-rates.png
 og:image: /sims/growth-rates/growth-rates.png
 twitter:image: /sims/growth-rates/growth-rates.png
 social:

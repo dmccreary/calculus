@@ -2,7 +2,7 @@
 title: Family of Antiderivatives
 description: Interactive visualization showing how different values of the constant C produce a family of parallel antiderivative curves. All antiderivatives of a function differ only by a constant.
 quality_score: 90
-image: /sims/antiderivative-family/antiderivative-family.png
+image: sims/antiderivative-family/antiderivative-family.png
 og:image: /sims/antiderivative-family/antiderivative-family.png
 twitter:image: /sims/antiderivative-family/antiderivative-family.png
 social:

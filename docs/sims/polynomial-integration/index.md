@@ -1,7 +1,7 @@
 ---
 title: Polynomial Integration
 description: Interactive step-by-step guide to integrating polynomial functions using the power rule, with animated transformations and graph visualization.
-image: /sims/polynomial-integration/polynomial-integration.png
+image: sims/polynomial-integration/polynomial-integration.png
 og:image: /sims/polynomial-integration/polynomial-integration.png
 twitter:image: /sims/polynomial-integration/polynomial-integration.png
 quality_score: 85

@@ -1,7 +1,7 @@
 ---
 title: Rate Interpretation Dashboard
 description: Interactive dashboard for interpreting derivative values in context by connecting numerical rates to physical meaning across multiple real-world scenarios.
-image: /sims/rate-interpretation-dashboard/rate-interpretation-dashboard.png
+image: sims/rate-interpretation-dashboard/rate-interpretation-dashboard.png
 og:image: /sims/rate-interpretation-dashboard/rate-interpretation-dashboard.png
 twitter:image: /sims/rate-interpretation-dashboard/rate-interpretation-dashboard.png
 social:

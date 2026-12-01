@@ -2,7 +2,7 @@
 title: Trig Derivatives Flashcards
 description: Interactive flashcard-style reference for memorizing derivatives of the six trigonometric functions with quiz mode for self-testing.
 quality_score: 90
-image: /sims/trig-derivatives-card/trig-derivatives-card.png
+image: sims/trig-derivatives-card/trig-derivatives-card.png
 og:image: /sims/trig-derivatives-card/trig-derivatives-card.png
 twitter:image: /sims/trig-derivatives-card/trig-derivatives-card.png
 social:
